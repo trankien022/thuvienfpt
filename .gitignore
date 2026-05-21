@@ -1,0 +1,51 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Build output
+.next
+.turbo
+out
+build
+dist
+*.tsbuildinfo
+next-env.d.ts
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# DB (libsql/SQLite)
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Test & coverage
+coverage
+.nyc_output
+testsprite_tests/tmp/
+playwright-report/
+test-results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode
+.idea
+*.log
+*.swp
+*.swo
+
+# Claude Code (local settings only — keep shared config tracked)
+.claude/settings.local.json
+.claude/cache/
+
+# Misc
+.cache
+*.pem
